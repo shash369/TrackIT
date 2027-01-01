@@ -1,9 +1,8 @@
 import { Text, View, StyleSheet } from "react-native";
-
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      <Text className="text-2xl font-bold bg-red-300">Hello, World from me</Text>
     </View>
   );
 }
